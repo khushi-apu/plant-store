@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blooming Oasis</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+<!-- Navbar -->
+<header class="bg-white shadow-md p-4 flex items-center">
+
+  <!-- Logo (Left) -->
+  <h1 class="text-green-700 font-bold text-xl flex-1">
+    🌿 Blooming Oasis
+  </h1>
+
+  <!-- Center Menu -->
+  <nav class="flex-1 text-center hidden md:block">
+    <a href="index.html" class="mx-4 hover:text-green-600">Home</a>
+    <a href="products.html" class="mx-4 hover:text-green-600">Products</a>
+    <a href="care.html" class="mx-4 hover:text-green-600">Care Guides</a>
+    <a href="about.html" class="mx-4 hover:text-green-600">About</a>
+    <a href="contact.html" class="mx-4 hover:text-green-600">Contact</a>
+  </nav>
+
+  <!-- Empty space (Right side balance) -->
+  <div class="flex-1"></div>
+
+</header>
+
+
+<div class="bg-gray-100 py-3 text-center shadow-sm">
+  <p id="datetime" class="text-gray-700 font-medium"></p>
+</div>
+
+
+
+
+  
+  <!-- Main Section -->
+  <section class=" mx-auto px-6 py-10">
+
+    <!-- Title -->
+    <div class="flex items-center gap-4 mb-10">
+      <span class="text-5xl">💚</span>
+      <h2 class="text-5xl font-bold text-green-700">
+        About Blooming Oasis
+      </h2>
+    </div>
+
+
+    <!-- Story Card -->
+    <div class="bg-white rounded-3xl p-10 card-shadow mb-10">
+
+      <h3 class="text-4xl font-bold text-gray-800 mb-6">
+        Our Story
+      </h3>
+
+      <p class="text-2xl text-gray-700 leading-relaxed mb-6">
+        Founded in 2020 by plant enthusiasts Mia and James Chen,
+        Blooming Oasis started in a small apartment with just 5 plants.
+        What began as a passion project quickly grew into a mission:
+
+        <span class="text-green-700 font-bold">
+          to bring nature indoors and help everyone become a confident plant parent.
+        </span>
+      </p>
+
+      <p class="text-2xl text-gray-700 leading-relaxed italic">
+        "We believe that plants have the power to transform spaces,
+        improve mental health, and reconnect us with nature.
+        Every plant we sell comes with our promise of quality and our
+        commitment to helping you succeed." - Mia Chen, Co-founder
+      </p>
+
+    </div>
+
+
+    <!-- Sustainable Section -->
+    <div class="bg-white rounded-3xl p-10 card-shadow mb-14">
+
+      <div class="flex items-center gap-4 mb-6">
+        <span class="text-4xl">🌍</span>
+
+        <h3 class="text-4xl font-bold text-gray-800">
+          Sustainable Sourcing
+        </h3>
+      </div>
+
+      <p class="text-2xl text-gray-700 leading-relaxed mb-8">
+        We prioritize eco-friendly packaging, responsible plant cultivation,
+        and working with local growers who share our values.
+        All our pots are biodegradable or recycled, and we use plastic-free shipping materials.
+      </p>
+
+      <!-- Tags -->
+      <div class="flex flex-wrap gap-4">
+
+        <span class="bg-green-500 text-black px-6 py-2 rounded-full text-xl">
+          🪴 Plastic-Free Shipping
+        </span>
+
+        <span class="bg-green-500 text-black px-6 py-2 rounded-full text-xl">
+          ♻️ Recycled Pots
+        </span>
+
+        <span class="bg-green-500 text-black px-6 py-2 rounded-full text-xl">
+          🤝 Fair Trade Growers
+        </span>
+
+      </div>
+
+    </div>
+
+
+    <!-- Team Title -->
+    <div class="flex items-center gap-4 mb-8">
+      <span class="text-5xl">🌿</span>
+
+      <h2 class="text-5xl font-bold text-gray-800">
+        Meet Our Plant Enthusiasts
+      </h2>
+    </div>
+
+
+    <!-- Team Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-14">
+
+      <!-- Member 1 -->
+      <div class="bg-white rounded-3xl p-10 text-center card-shadow hover:-translate-y-2 transition duration-300">
+
+        <div class="w-36 h-36 rounded-full bg-green-500 mx-auto flex items-center justify-center text-white text-6xl mb-6">
+          M
+        </div>
+
+        <h3 class="text-4xl font-bold text-gray-800 mb-3">
+          Mia Chen
+        </h3>
+
+        <p class="text-green-600 text-2xl mb-5">
+          Co-founder & Plant Curator
+        </p>
+
+        <p class="text-xl text-gray-700 italic">
+          "Obsessed with rare aroids and monsteras!"
+        </p>
+
+      </div>
+
+
+      <!-- Member 2 -->
+      <div class="bg-white rounded-3xl p-10 text-center card-shadow hover:-translate-y-2 transition duration-300">
+
+        <div class="w-36 h-36 rounded-full bg-green-500 mx-auto flex items-center justify-center text-white text-6xl mb-6">
+          J
+        </div>
+
+        <h3 class="text-4xl font-bold text-gray-800 mb-3">
+          James Chen
+        </h3>
+
+        <p class="text-green-600 text-2xl mb-5">
+          Co-founder & Operations
+        </p>
+
+        <p class="text-xl text-gray-700 italic">
+          "Making plant parenthood accessible for all."
+        </p>
+
+      </div>
+
+
+      <!-- Member 3 -->
+      <div class="bg-white rounded-3xl p-10 text-center card-shadow hover:-translate-y-2 transition duration-300">
+
+        <div class="w-36 h-36 rounded-full bg-green-500 mx-auto flex items-center justify-center text-white text-6xl mb-6">
+          E
+        </div>
+
+        <h3 class="text-4xl font-bold text-gray-800 mb-3">
+          Elena Rodriguez
+        </h3>
+
+        <p class="text-green-600 text-2xl mb-5">
+          Plant Health Specialist
+        </p>
+
+        <p class="text-xl text-gray-700 italic">
+          "Plant doctor and propagation expert."
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- Article Link -->
+    <div class="border-t border-gray-300 pt-10 text-center mb-16">
+      <a href="#" class="text-green-600 text-3xl hover:text-green-700 transition">
+        📚 Read about plant benefits (External Article) →
+      </a>
+    </div>
+
+
+  </section>
+
+
+ <footer class="mt-12 text-center text-gray-500">
+      <div class="flex items-center justify-center gap-2 text-green-800 font-medium mb-1">
+        🌿 Blooming Oasis - Bringing Nature Indoors 🌿
+      </div>
+      <p class="text-sm">© 2024 All rights reserved</p>
+    </footer>
+
+
+<!-- JS -->
+<script src="./js/script.js">
+
+
+</script>
+
+</body>
+</html>

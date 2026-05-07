@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blooming Oasis</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+<!-- Navbar -->
+<header class="bg-white shadow-md p-4 flex items-center">
+
+  <!-- Logo (Left) -->
+  <h1 class="text-green-700 font-bold text-xl flex-1">
+    🌿 Blooming Oasis
+  </h1>
+
+   <nav class="flex-1 text-center hidden md:block">
+    <a href="index.html" class="mx-4 hover:text-green-600">Home</a>
+    <a href="products.html" class="mx-4 hover:text-green-600">Products</a>
+    <a href="care.html" class="mx-4 hover:text-green-600">Care Guides</a>
+    <a href="about.html" class="mx-4 hover:text-green-600">About</a>
+    <a href="contact.html" class="mx-4 hover:text-green-600">Contact</a>
+  </nav>
+
+  <!-- Empty space (Right side balance) -->
+  <div class="flex-1"></div>
+
+</header>
+
+
+<div class="bg-gray-100 py-3 text-center shadow-sm">
+  <p id="datetime" class="text-gray-700 font-medium"></p>
+</div>
+
+<!-- Offer Banner -->
+<div class="bg-white mt-4 mx-6 p-4 rounded-xl shadow flex justify-between items-center">
+  <p class="text-green-700 font-semibold">⭐ Join Our Membership Club - Get 15% Off!</p>
+  <button onclick="toggleBanner()" class="text-gray-500">⌄</button>
+</div>
+
+<!-- Quiz Section -->
+<section class="bg-white mt-6 mx-6 p-6 rounded-xl shadow">
+  <h2 class="text-green-700 text-xl font-bold mb-2">🌱 Plant Matchmaker Quiz</h2>
+  <p class="text-gray-600 mb-4">Tell us your preferences and we'll recommend the perfect plant!</p>
+
+  <div class="grid md:grid-cols-3 gap-4">
+    
+    <select id="sunlight" class="p-3 border rounded-lg">
+      <option>Low Light</option>
+      <option>Medium Light</option>
+      <option>Bright Light</option>
+    </select>
+
+    <select id="care" class="p-3 border rounded-lg">
+      <option>Beginner (Very Easy)</option>
+      <option>Intermediate</option>
+      <option>Expert</option>
+    </select>
+
+    <select id="pet" class="p-3 border rounded-lg">
+      <option>Yes, must be pet-safe</option>
+      <option>No pets</option>
+    </select>
+  </div>
+
+  <button onclick="getPlant()" class="mt-4 bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700">
+    Get My Plant Match →
+  </button>
+
+  <p id="result" class="mt-4 text-green-700 font-semibold"></p>
+</section>
+
+<!-- Categories -->
+<section class="mt-6 mx-6">
+  <h2 class="text-green-700 font-bold text-xl mb-4">🌿 Our Lush Plant Collection</h2>
+
+  <div class="grid md:grid-cols-4 gap-4">
+    <div class="bg-green-700 text-white p-10 rounded-xl text-center text-2xl">Monstera</div>
+    <div class="bg-green-600 text-white p-10 rounded-xl text-center text-2xl">Fiddle Leaf</div>
+    <div class="bg-green-500 text-white p-10 rounded-xl text-center text-2xl">Snake Plant</div>
+    <div class="bg-green-400 text-white p-10 rounded-xl text-center text-2xl">Pothos</div>
+  </div>
+</section>
+
+<!-- Popular Plants -->
+<section class="mt-8 mx-6">
+  <h2 class="text-green-700 font-bold text-xl mb-4">⭐ Popular Houseplants</h2>
+
+  <div class="grid md:grid-cols-4 gap-4">
+
+    <div class="bg-white rounded-xl shadow overflow-hidden">
+      <div class="bg-green-700 text-white p-10 text-center text-xl">Monstera</div>
+      <div class="p-4">
+        <h3 class="font-bold">Monstera Deliciosa</h3>
+        <p>$35.00</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow overflow-hidden">
+      <div class="bg-green-600 text-white p-10 text-center text-xl">Snake Plant</div>
+      <div class="p-4">
+        <h3 class="font-bold">Snake Plant</h3>
+        <p>$25.00</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow overflow-hidden">
+      <div class="bg-green-500 text-white p-10 text-center text-xl">Pothos</div>
+      <div class="p-4">
+        <h3 class="font-bold">Golden Pothos</h3>
+        <p>$18.00</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow overflow-hidden">
+      <div class="bg-green-400 text-white p-10 text-center text-xl">Fiddle Leaf</div>
+      <div class="p-4">
+        <h3 class="font-bold">Fiddle Leaf Fig</h3>
+        <p>$45.00</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="mt-8 mx-6">
+  <div class=" mx-auto">
+    
+    <!-- Section Title -->
+    <h2 class="text-2xl font-bold text-green-800 mb-8 flex items-center gap-2">
+      🎁 Curated Collections
+    </h2>
+
+    <!-- Grid Container -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      
+      <!-- Card 1 -->
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+        <h3 class="font-bold text-green-900 flex items-center gap-2">
+          🌵 Desert Dwellers
+        </h3>
+        <p class="text-gray-600 mt-2">Cacti & Succulents bundle - 4 plants for $40</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+        <h3 class="font-bold text-green-900 flex items-center gap-2">
+          🌿 Air Purifiers
+        </h3>
+        <p class="text-gray-600 mt-2">Snake Plant, Spider Plant, Peace Lily - $55</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+        <h3 class="font-bold text-green-900 flex items-center gap-2">
+          🌸 Pet Safe Collection
+        </h3>
+        <p class="text-gray-600 mt-2">All non-toxic for furry friends - $60</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+        <h3 class="font-bold text-green-900 flex items-center gap-2">
+          🌱 Beginner Bundle
+        </h3>
+        <p class="text-gray-600 mt-2">Easy care plants perfect for starters - $45</p>
+      </div>
+
+      <!-- Card 5 (with Button) -->
+      <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+        <h3 class="font-bold text-green-800 text-xl flex items-center gap-2">
+          📚 Plant Care Guides
+        </h3>
+        <p class="text-gray-600 mt-2 mb-4">Learn how to keep your plants thriving with our expert tips.</p>
+        <button class="border-2 border-green-600 text-green-700 px-4 py-2 rounded-lg font-medium hover:bg-green-50 transition-colors">
+          View All Guides →
+        </button>
+      </div>
+
+      <!-- Card 6 (with Button) -->
+      <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+        <h3 class="font-bold text-green-800 text-xl flex items-center gap-2">
+          💚 About Blooming Oasis
+        </h3>
+        <p class="text-gray-600 mt-2 mb-4">We're on a mission to bring nature indoors and help everyone become a confident plant parent.</p>
+        <button class="border-2 border-green-600 text-green-700 px-4 py-2 rounded-lg font-medium hover:bg-green-50 transition-colors">
+          Learn Our Story →
+        </button>
+      </div>
+
+    </div>
+
+    <!-- External Link Divider -->
+    <div class=" border-t border-gray-200 text-center">
+      <a href="#" class="text-green-600 font-medium hover:underline flex items-center justify-center gap-2">
+        🌻 Learn more about plant care at RHS (External Resource) →
+      </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-12 text-center text-gray-500">
+      <div class="flex items-center justify-center gap-2 text-green-800 font-medium mb-1">
+        🌿 Blooming Oasis - Bringing Nature Indoors 🌿
+      </div>
+      <p class="text-sm">© 2024 All rights reserved</p>
+    </footer>
+
+  </div>
+</section>
+
+<!-- JS -->
+<script src="./js/script.js">
+
+
+</script>
+
+</body>
+</html>
